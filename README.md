@@ -7,8 +7,8 @@ This project evaluates and compares different classification algorithms to predi
 ML-Comparison-Project/
 ├── data/               # Datasets (Social_Network_Data.xlsx)
 ├── src/                # Python scripts for model training (main.py)
-├── results/            # Placeholder for results
-       └── image.png
+├── results/            # Model comparison plot
+       └── Result.jpeg
 ├── .gitignore          # Files Git should ignore
 ├── README.md           # Summary of model performance
 └── requirements.txt    # Python dependencies
@@ -27,6 +27,10 @@ The models are compared using the following metrics:
 - **F1-Score**: Harmonic mean of Precision and Recall.
 - **Sensitivity (Recall)**: Ability to find all positive instances.
 - **Specificity**: Ability to find all negative instances.
+
+## Tech stack
+
+Python · scikit-learn · pandas
 
 ## How to Run
 1. **Clone the repository** (or download the source).
